@@ -1,0 +1,25 @@
+public abstract class moeda {
+
+    protected double valor;
+
+    public moeda(double valor) {
+        this.valor = valor;
+    }
+
+    public abstract double converter();
+
+    @Override
+    public String toString() {
+        return "Valor: " + String.format("%.2f", valor);
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj)
+            return true;
+        if (obj == null || getClass() != obj.getClass())
+            return false;
+        moeda moeda = (moeda) obj;
+        return Double.compare(moeda.valor, valor) == 0;
+    }
+}
