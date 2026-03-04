@@ -1,5 +1,7 @@
 public abstract class moeda {
 
+    // aqui a classe moeda é abstrata, pois não faz sentido criar uma moeda genérica
+
     protected double valor;
 
     public moeda(double valor) {
